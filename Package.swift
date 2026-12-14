@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "WindSDK",
-            url: "https://sdkres.sigmob.cn/wind/ios/5.2.0_54b915fa17309ac957bab5b3d6a3ea27/WindSDK_5.2.0_20261015.zip",
-            checksum: "57b3f6a5ec4e433495b722951ae69b60919bd2b3ef4a74de0823390caef229f9"
+            url: "https://sdkres.sigmob.cn/wind/ios/5.2.1_adf9e4aca15ca5a776ceddf31b8c3876/WindSDK_5.2.1_20261113.zip",
+            checksum: "7389e2c106f70129944275fae26d219a8b251f886aa37f25fdf138f6f8b936b9"
         ),
         .target(
             name: "WindSDKPackage",

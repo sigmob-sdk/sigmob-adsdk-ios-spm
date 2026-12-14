@@ -2,13 +2,13 @@
 
 Generated release package. Do not edit manually.
 
-- Package version: 5.2.3
+- Package version: 5.2.4
 - Product: `WindSDK`
 - Module: `WindSDK`
-- Binary: https://sdkres.sigmob.cn/wind/ios/5.2.0_54b915fa17309ac957bab5b3d6a3ea27/WindSDK_5.2.0_20261015.zip
+- Binary: https://sdkres.sigmob.cn/wind/ios/5.2.1_adf9e4aca15ca5a776ceddf31b8c3876/WindSDK_5.2.1_20261113.zip
 - Minimum iOS (verify against SDK support policy): 11.0
 
-SPM packaging repair: runtime SDK remains 5.1.4. Rebuilt genuine arm64 iOS Simulator objects; device arm64 and simulator x86_64 are unchanged. Minimum iOS is 13.0 on device; arm64 Simulator requires iOS 14.0. WindFoundation uses a version range starting at 1.12.16.
+SPM packaging repair: runtime SDK remains 5.2.1. 
 
 ## Dependencies
 
